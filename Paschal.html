@@ -1,0 +1,17 @@
+<html>
+<body>
+<h2>Penjumlahan Dua Angka</h2><input type="number" id="angka1"placeholder="Angka pertama"><input type="number" id="angka2"placeholder="Angka kedua"><br><button onclick="tambah()">tambah</button><br><button onclick="kurang()">kurang</button><br><button onclick="kali()">kali</button><br><button onclick="bagi()">bagi</button><p>Hasil:<span id="hasil">
+</p>
+</span>
+<script>
+
+function tambah(){let a=document.getElementById("angka1").value;let b =document.getElementById("angka2").value;let hasil = Number(a) + Number(b);document.getElementById("hasil").innerText= hasil;}
+
+function kurang(){let a=document.getElementById("angka1").value;let b =document.getElementById("angka2").value;let hasil = Number(a) - Number(b);document.getElementById("hasil").innerText= hasil;}
+
+function kali(){let a=document.getElementById("angka1").value;let b =document.getElementById("angka2").value;let hasil = Number(a) * Number(b);document.getElementById("hasil").innerText= hasil;}
+
+function bagi(){let a=document.getElementById("angka1").value;let b =document.getElementById("angka2").value;let hasil = Number(a) / Number(b);document.getElementById("hasil").innerText= hasil;}
+</script>
+</body>
+</html>
